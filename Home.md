@@ -1,8 +1,8 @@
 ### Windows registry
 ## What's windows registry?
-•	The Registry is a database used to store information and settings for all the hardware, software, users, and preferences of the PC. 
-•	Whenever a user makes changes to a Control Panel setting, or File Associations, System Policies, or installed software, the changes are reflected and stored in the Registry.
-•	For example, when a program is installed, a new subkey containing settings such as a program's location, its version, and how to start the program, are all added to the Windows Registry.
+* 	The Registry is a database used to store information and settings for all the hardware, software, users, and preferences of the PC. 
+* 	Whenever a user makes changes to a Control Panel setting, or File Associations, System Policies, or installed software, the changes are reflected and stored in the Registry.
+* 	For example, when a program is installed, a new subkey containing settings such as a program's location, its version, and how to start the program, are all added to the Windows Registry.
  
 ## Registry root keys or categories
 When first opening the Windows Registry Editor, it displays root keys that contain all registry values. Some versions of Windows have as many as seven top-level categories, while Windows 10 has five. that's
